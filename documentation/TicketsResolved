@@ -1,0 +1,45 @@
+## Resolved Tickets in Simulation
+
+Ticket #: INC0012851
+Priority: Critical
+Problem: A user has been locked out oof their account after attempting multiple passwords. They need to log in for a presentation. If not resolved in time, it would cost the company large amounts of money.
+Steps Taken: Communicated with the user and verified their identity through SMS. Unlocked the user's account and reset their password. Then, immediately contacted the user to reset their password and log in.
+Resolution: Unlocked user account and reset password.
+Outcome: User successfully logged in on time for their presentation.
+
+Ticket #: INC0012867
+Priority: High
+Problem: Users across theorganization are experiencing slow file server access.
+Steps Taken: Reviewed the file server and it currently has 450 active connections with memory usage. Suspected usage of background proccesses running.
+Resolution: Rebooted file server and communicated with users about the server reboot.
+Outcome: File access became normal. Issue resolved.
+
+Ticket #: INC0012870
+Priority: High
+Problem: All network printers appear offline and are currently not working.
+Steps Taken: Examined network equipment and printer server is not responding to ICMP requests.
+Resolution: Rebooted the printer server.
+Outcome: All printers started working properly.
+
+Ticket #: INC0012875
+Priority: High
+Problem: Emails sent by the Sales team are being received hours after sending.
+Steps Taken: Monitored email exchange server for usage and discovered high CPU usage.
+Resolution: REbooted email exchange server.
+Outcome: Emails are sent in a timely fashion.
+
+Ticket #: INC0012853
+Priority: Medium
+Problem: A new employee is being onboarded to the Engineering department and they need a user account created in Active Directory.
+Steps Taken: Added the new user Jennifer Torres to the Engineering department with the title of Junior Developer in Active Directory.
+Resolution: Created an account for a new user.
+Outcome: An onboarding system provisioned Jennifer's resources after an account was created in Active Directory.
+
+
+Ticket #: INC0012872
+Priority: Low
+Problem: WiFi is not reachable in the cafeteria area.
+Steps Taken: Checked the network appliances and noticed the Access Point for the cafeteria was turned off.
+Resolution: Powered the cafeteria Access Point on.
+Outcome: WiFi became availible in the cafeteria area.
+
